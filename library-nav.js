@@ -299,7 +299,11 @@
     + '#uke-lib-sidebar .uke-lib-brand{font-family:var(--uke-font-display,\'Montserrat\',sans-serif);'
     + 'font-weight:900;font-size:13.5px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:3px;'
     + 'color:var(--uke-rojo,#E30233);}'
-    + '#uke-lib-sidebar .uke-lib-sub{font-size:10px;color:#8A8A93;margin-bottom:18px;line-height:1.4;}'
+    + '#uke-lib-sidebar .uke-lib-sub{font-size:10px;color:#8A8A93;margin-bottom:14px;line-height:1.4;}'
+    + '#uke-lib-sidebar .uke-lib-add{display:block;text-align:center;font-family:var(--uke-font-display,\'Montserrat\',sans-serif);'
+    + 'font-weight:800;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;'
+    + 'color:#fff;background:var(--uke-rojo,#E30233);padding:8px 10px;border-radius:999px;margin-bottom:16px;}'
+    + '#uke-lib-sidebar .uke-lib-add:hover{background:#C7022D;}'
     + '#uke-lib-sidebar .uke-lib-home{display:block;font-size:10.5px;color:#8A8A93;'
     + 'text-decoration:none;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid #EDEDF0;}'
     + '#uke-lib-sidebar .uke-lib-home:hover{color:var(--uke-rojo,#E30233);}'
@@ -435,6 +439,7 @@
     nav.innerHTML = '<div class="uke-lib-inner">'
       + '<div class="uke-lib-brand">Biblioteca Uke</div>'
       + '<div class="uke-lib-sub">Reportes de todas las cuentas</div>'
+      + '<a class="uke-lib-add" href="cargar.html">&#43; Cargar reporte</a>'
       + linksHtml
       + '</div>';
 
