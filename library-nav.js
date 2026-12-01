@@ -234,14 +234,6 @@
       externo: true,
       cargado: "2026-11-27"
     },
-    {
-      cliente: "Vans Argentina",
-      titulo: "Análisis CX",
-      descripcion: "",
-      href: "https://claude.ai/artifact/SP2rbDzTB2yge1PVRVYGPw#s1",
-      externo: true,
-      cargado: "2026-12-01"
-    },
     // @@UKE_NUEVOS_REPORTES@@
   ];
 
