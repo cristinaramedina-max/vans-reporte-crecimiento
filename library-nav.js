@@ -47,7 +47,7 @@
       cliente: 'Vans Uruguay',
       titulo: 'Dashboard Ecommerce',
       descripcion: 'Ventas, productos y BLM de Vans Uruguay. Datos en vivo desde Google Sheets (con fallback embebido).',
-      href: 'BLM_Vans_UY.html'
+      href: 'BLM_Vans_UY_Ukelele.html'
     },
     {
       cliente: 'Hush Puppies',
