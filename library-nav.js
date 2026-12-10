@@ -234,6 +234,14 @@
       externo: true,
       cargado: "2026-11-27"
     },
+    {
+      cliente: "Hush Puppies",
+      titulo: "Análisis de Canales NOV26",
+      descripcion: "",
+      href: "https://claude.ai/artifact/TdPvDHZJTPNC7e3QZSm7PB?sk=d4iJefYgvgLR-SMUv6BGSQ#resumen",
+      externo: true,
+      cargado: "2026-12-10"
+    },
     // @@UKE_NUEVOS_REPORTES@@
   ];
 
