@@ -242,6 +242,13 @@
       externo: true,
       cargado: "2026-12-10"
     },
+    {
+      cliente: "Grimoldi",
+      titulo: "Aviso de stock",
+      descripcion: "Pedidos de aviso de stock del grupo (Grimoldi, Hush Puppies, TNF, Merrell, Cat) del 28/11 al 9/12: modelos, artículos y talles más pedidos.",
+      href: "Grimoldi_Aviso_Stock.html",
+      cargado: "2026-12-11"
+    },
     // @@UKE_NUEVOS_REPORTES@@
   ];
 
