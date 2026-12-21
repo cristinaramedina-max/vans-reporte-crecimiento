@@ -246,7 +246,7 @@
     },
     {
       cliente: "Vans Argentina",
-      titulo: "Base_Comunicacion_VANS_Argentina",
+      titulo: "Base Comunicacion VANS Argentina",
       descripcion: "",
       href: "Base_Comunicacion_VANS_Argentina.html",
       cargado: "2026-12-21"
