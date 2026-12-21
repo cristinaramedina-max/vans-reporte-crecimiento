@@ -246,7 +246,7 @@
     {
       cliente: "Total Grupo",
       titulo: "Base_Comunicacion_Grimoldi_HushPuppies_gate",
-      descripcion: "",
+      descripcion: "Info Masterdata, origenes de datos y NPS",
       href: "Base_Comunicacion_Grimoldi_HushPuppies_gate.html",
       cargado: "2026-12-21"
     },
