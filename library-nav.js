@@ -249,6 +249,13 @@
       href: "Grimoldi_Aviso_Stock.html",
       cargado: "2026-12-11"
     },
+    {
+      cliente: "Total Grupo",
+      titulo: "Base_Comunicacion_Grimoldi_HushPuppies_gate",
+      descripcion: "",
+      href: "Base_Comunicacion_Grimoldi_HushPuppies_gate.html",
+      cargado: "2026-12-21"
+    },
     // @@UKE_NUEVOS_REPORTES@@
   ];
 
