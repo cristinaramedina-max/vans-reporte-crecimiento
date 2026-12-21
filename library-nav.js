@@ -27,12 +27,6 @@
     },
     {
       cliente: 'Vans Argentina',
-      titulo: 'Base & Comunicación',
-      descripcion: 'Tamaño de base de contactos, opt-ins y canales de comunicación.',
-      href: 'Base_Comunicacion_VANS_Argentina.html'
-    },
-    {
-      cliente: 'Vans Argentina',
       titulo: 'Roadmap de Crecimiento',
       descripcion: 'Plan de acción 2026–2027: iniciativas por trimestre, frente estratégico y estado.',
       href: 'Vans_Roadmap_Crecimiento.html'
