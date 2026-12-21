@@ -250,6 +250,13 @@
       href: "Base_Comunicacion_Grimoldi_HushPuppies_gate.html",
       cargado: "2026-12-21"
     },
+    {
+      cliente: "Vans Argentina",
+      titulo: "Base_Comunicacion_VANS_Argentina",
+      descripcion: "",
+      href: "Base_Comunicacion_VANS_Argentina.html",
+      cargado: "2026-12-21"
+    },
     // @@UKE_NUEVOS_REPORTES@@
   ];
 
